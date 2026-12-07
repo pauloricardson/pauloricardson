@@ -1,13 +1,16 @@
-<img src="assets/header.svg" alt="Paulo Ricardson: desenvolvedor back-end Java, agentes de IA e saúde pública" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Paulo Ricardson: desenvolvedor back-end Java"/>
 
-## 👨‍💻 Sobre mim
+<p align="center">
+<a href="https://github.com/softex-sistemas-agentes-paulo-ricardson"><img src="https://img.shields.io/badge/TrendsIA-4F46E5?style=for-the-badge&logo=openai&logoColor=white" alt="TrendsIA"/></a>
+<a href="https://github.com/pauloricardson?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Reposit%C3%B3rios"/></a>
+<a href="mailto:pauloricardsonsilvacosta@gmail.com"><img src="https://img.shields.io/badge/E--mail-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="E--mail"/></a>
+</p>
 
-- ☕ Foco em **back-end com Java e Spring Boot**
-- 🏥 Desenvolvo soluções para a **regulação em saúde no SUS**
-- 🤖 Em formação em **Agentes de IA** pelo programa TrendsIA (Núcleo Softex Campinas)
-- 🛰️ Pesquiso **visão computacional** aplicada a sensoriamento remoto
+<img src="assets/sec-sobre.svg" width="100%" alt="Sobre mim"/>
 
-## ⭐ Projetos em destaque
+<img src="assets/sobre.svg" width="100%" alt="Back-end com Java e Spring Boot; saúde pública no SUS; agentes de IA e visão computacional"/>
+
+<img src="assets/sec-projetos.svg" width="100%" alt="Projetos em destaque"/>
 
 <p align="center">
 <img src="assets/sus.svg" width="49%" alt="Regulação em Saúde no SUS: Java 21, Spring Boot 4, MySQL"/>
@@ -18,23 +21,20 @@
 
 🍌 Veja também: [classificação de doenças em bananeiras](https://github.com/pauloricardson/classificacao-doencas-bananeiras), uma aplicação web com modelo de classificação de imagens.
 
-## 🎓 Formação prática
+<img src="assets/sec-formacao.svg" width="100%" alt="Formação"/>
 
-| Programa | O que fiz |
-|---|---|
-| **TrendsIA** · Capacitação em Agentes de IA | Aplicação em Python que usa um LLM por API REST para reescrever mensagens em tom formal; análise de viabilidade de IA em um caso real *(em andamento)* |
-| **Residência em TIC** · Capacita Brasil / iRede, MCTI e Softex | Contribuição no MVP de ponto eletrônico em Java, em equipe: controlador de usuários, testes com JUnit e documentação |
+<a href="https://github.com/softex-sistemas-agentes-paulo-ricardson"><img src="assets/trendsia.svg" width="100%" alt="TrendsIA, Capacitação em Agentes de IA, em andamento: ver meus projetos"/></a>
 
-## 🛠️ Tecnologias
+<p align="center"><a href="https://github.com/softex-sistemas-agentes-paulo-ricardson/p0-primeiro-fluxo-llm">P0 · Primeiro fluxo com LLM</a> &nbsp;•&nbsp; <a href="https://github.com/softex-sistemas-agentes-paulo-ricardson/p1-analise-viabilidade-caso-real">P1 · Análise de viabilidade</a></p>
+
+<img src="assets/residencia.svg" width="100%" alt="Residência em TIC: MVP de ponto eletrônico em Java"/>
+
+<img src="assets/sec-stack.svg" width="100%" alt="Tecnologias"/>
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=java,spring,python,ts,js,react,nodejs,mysql,docker,nginx,git,github&perline=6" alt="Java, Spring, Python, TypeScript, JavaScript, React, Node.js, MySQL, Docker, Nginx, Git, GitHub"/>
 
 </div>
-
-## 📫 Vamos conversar?
-
-Aberto a oportunidades e colaborações. Meu e-mail está no perfil.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2563eb&height=90&section=footer" alt="" width="100%"/>
