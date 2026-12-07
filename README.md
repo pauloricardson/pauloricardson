@@ -1,34 +1,40 @@
-# Olá, eu sou o Paulo Ricardson 👋
+<img src="assets/header.svg" alt="Paulo Ricardson: desenvolvedor back-end Java, agentes de IA e saúde pública" width="100%"/>
 
-**Desenvolvedor back-end Java** e estudante de Ciência da Computação no IFCE, campus Iguatu.
-Construo sistemas para problemas reais, com atenção especial à **saúde pública**.
+## 👨‍💻 Sobre mim
 
-## 🚀 Em que estou trabalhando
+- ☕ Foco em **back-end com Java e Spring Boot**
+- 🏥 Desenvolvo soluções para a **regulação em saúde no SUS**
+- 🤖 Em formação em **Agentes de IA** pelo programa TrendsIA (Núcleo Softex Campinas)
+- 🛰️ Pesquiso **visão computacional** aplicada a sensoriamento remoto
 
-**Regulação em saúde no SUS** · *Java 21, Spring Boot, MySQL, Flyway*\
-Sistema municipal de regulação, com foco inicial em odontologia, com requisitos, regras de negócio e modelagem de dados documentados.
+## ⭐ Projetos em destaque
 
-**Triagem e encaminhamento odontológico** · *Java, Spring Boot, React, TypeScript, MariaDB, Docker, Nginx*\
-Encaminhamento de pacientes para especialidades odontológicas na rede municipal.
+<p align="center">
+<img src="assets/sus.svg" width="49%" alt="Regulação em Saúde no SUS: Java 21, Spring Boot 4, MySQL"/>
+<img src="assets/triagem.svg" width="49%" alt="Triagem Odontológica: Spring Boot, React, MariaDB, Docker"/>
+<img src="assets/mapa.svg" width="49%" alt="Mapa da Acessibilidade, em equipe: React, Node.js, Prisma, MySQL"/>
+<a href="https://github.com/pauloricardson/my-contacts-project"><img src="assets/contacts.svg" width="49%" alt="MyContacts API: Java 21, Spring Security, JUnit 5"/></a>
+</p>
 
-**Pesquisa em visão computacional** · *Processamento digital de imagens*\
-Pesquisa de TCC sobre imagens de satélite e sensoriamento remoto.
+🍌 Veja também: [classificação de doenças em bananeiras](https://github.com/pauloricardson/classificacao-doencas-bananeiras), uma aplicação web com modelo de classificação de imagens.
 
-## 📌 Projetos abertos
+## 🎓 Formação prática
 
-- [**MyContacts API**](https://github.com/pauloricardson/my-contacts-project): API REST multiusuário com Spring Boot, JWT, Swagger e testes automatizados (JUnit 5, Mockito, MockMvc).
-- [**Classificação de doenças em bananeiras**](https://github.com/pauloricardson/classificacao-doencas-bananeiras): aplicação web com modelo de classificação de imagens.
+| Programa | O que fiz |
+|---|---|
+| **TrendsIA** · Capacitação em Agentes de IA | Aplicação em Python que usa um LLM por API REST para reescrever mensagens em tom formal; análise de viabilidade de IA em um caso real *(em andamento)* |
+| **Residência em TIC** · Capacita Brasil / iRede, MCTI e Softex | Contribuição no MVP de ponto eletrônico em Java, em equipe: controlador de usuários, testes com JUnit e documentação |
 
 ## 🛠️ Tecnologias
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+<div align="center">
 
-## 📫 Contato
+<img src="https://skillicons.dev/icons?i=java,spring,python,ts,js,react,nodejs,mysql,docker,nginx,git,github&perline=6" alt="Java, Spring, Python, TypeScript, JavaScript, React, Node.js, MySQL, Docker, Nginx, Git, GitHub"/>
 
-Aberto a oportunidades e colaborações. Fale comigo pelo e-mail do meu perfil.
+</div>
+
+## 📫 Vamos conversar?
+
+Aberto a oportunidades e colaborações. Meu e-mail está no perfil.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2563eb&height=90&section=footer" alt="" width="100%"/>
