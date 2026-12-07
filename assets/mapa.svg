@@ -1,4 +1,0 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 190' width='440' height='190'>
-<rect x='1' y='1' width='438' height='188' rx='14' fill='#0f172a' stroke='#334155'/><rect x='24' y='1' width='80' height='4' fill='#c084fc'/>
-<text x='24' y='52' font-family='Segoe UI,Ubuntu,Helvetica,Arial,sans-serif' font-size='19' font-weight='700' fill='#fff'>♿ Mapa da Acessibilidade</text><text x='24' y='88' font-family='Segoe UI,Ubuntu,Helvetica,Arial,sans-serif' font-size='15' fill='#cbd5e1'>Mapeamento e consulta de</text><text x='24' y='110' font-family='Segoe UI,Ubuntu,Helvetica,Arial,sans-serif' font-size='15' fill='#cbd5e1'>acessibilidade urbana.</text><text x='24' y='132' font-family='Segoe UI,Ubuntu,Helvetica,Arial,sans-serif' font-size='15' fill='#cbd5e1'>👥 Projeto em equipe</text>
-<text x='24' y='168' font-family='ui-monospace,Consolas,Menlo,monospace' font-size='13' fill='#c084fc'>React · Node.js · Prisma · MySQL</text></svg>

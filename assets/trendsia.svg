@@ -1,5 +1,0 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 170' width='900' height='170'><style>.p{animation:p 2s ease-in-out infinite alternate}@keyframes p{from{opacity:.35}}</style><defs><linearGradient id='g' x2='1'><stop stop-color='#312e81'/><stop offset='1' stop-color='#0f766e'/></linearGradient></defs>
-<rect width='900' height='170' rx='16' fill='url(#g)'/><circle class='p' cx='36' cy='36' r='6' fill='#5eead4'/><text x='52' y='42' font-family='ui-monospace,Consolas,Menlo,monospace' font-size='14' fill='#99f6e4'>EM ANDAMENTO</text>
-<text x='30' y='82' font-family='Segoe UI,Ubuntu,Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='#fff'>TrendsIA · Capacitação em Agentes de IA</text>
-<text x='30' y='112' font-family='Segoe UI,Ubuntu,Helvetica,Arial,sans-serif' font-size='17' fill='#e2e8f0'>Núcleo Softex Campinas · primeiro fluxo com LLM em Python e análise de viabilidade</text>
-<rect x='30' y='128' width='230' height='30' rx='15' fill='#fff'/><text x='145' y='148' text-anchor='middle' font-family='Segoe UI,Ubuntu,Helvetica,Arial,sans-serif' font-size='15' font-weight='700' fill='#312e81'>Ver meus projetos →</text></svg>

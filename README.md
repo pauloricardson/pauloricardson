@@ -1,56 +1,39 @@
-<img src="assets/header.svg" width="100%" alt="Paulo Ricardson: desenvolvedor back-end Java"/>
+<img src="assets/hero.svg" width="100%" alt="Paulo Ricardson, Ciência da Computação no IFCE Iguatu, aberto a estágio"/>
+
+<p align="center"><a href="https://github.com/softex-sistemas-agentes-paulo-ricardson"><img src="https://img.shields.io/badge/TrendsIA-F97316?style=for-the-badge&logo=openai&logoColor=white" alt="TrendsIA"/></a> <a href="mailto:dev.ricardson@gmail.com"><img src="https://img.shields.io/badge/E--mail-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a> <a href="https://app.roboflow.com/detectionbunchstalk/detection_bunch_stalk-xd2v9/10"><img src="https://img.shields.io/badge/Dataset-F97316?style=for-the-badge&logo=roboflow&logoColor=white" alt="Dataset público"/></a></p>
+
+<img src="assets/t0.svg" width="100%" alt="Sobre mim"/>
+
+<img src="assets/about.svg" width="100%" alt="Sou estudante de Ciência da Computação no IFCE Iguatu, com conclusão prevista para 2028. Gosto de transformar problemas reais em software: hoje, principalmente na saúde pública, em sistemas de triagem, encaminhamento e regulação. Na pesquisa, uso visão computacional em imagens agrícolas, sobretudo na cultura da banana. Estou me aprofundando em agentes de IA e tenho interesse em segurança da informação."/>
+
+<img src="assets/t5.svg" width="100%" alt="O que eu faço"/>
 
 <p align="center">
-<a href="https://github.com/softex-sistemas-agentes-paulo-ricardson"><img src="https://img.shields.io/badge/TrendsIA-4F46E5?style=for-the-badge&logo=openai&logoColor=white" alt="TrendsIA"/></a>
-<a href="https://github.com/pauloricardson?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Reposit%C3%B3rios"/></a>
-<a href="mailto:dev.ricardson@gmail.com"><img src="https://img.shields.io/badge/E--mail-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="E--mail"/></a>
+<img src="assets/s1.svg" width="49%" alt="Back-end: APIs REST com Java e Spring Boot"/>
+<img src="assets/s2.svg" width="49%" alt="Dados: modelagem relacional, UML, normalização"/>
+<img src="assets/s3.svg" width="49%" alt="Segurança: proteção de dados e LGPD"/>
+<img src="assets/s4.svg" width="49%" alt="IA: deep learning, visão computacional e LLM"/>
 </p>
 
-<img src="assets/sec-sobre.svg" width="100%" alt="Sobre mim"/>
-
-<img src="assets/sobre.svg" width="100%" alt="Back-end com Java e Spring Boot; saúde pública no SUS; agentes de IA e visão computacional"/>
-
-<img src="assets/sec-projetos.svg" width="100%" alt="Projetos em destaque"/>
+<img src="assets/t1.svg" width="100%" alt="Projetos"/>
 
 <p align="center">
-<img src="assets/sus.svg" width="49%" alt="Regulação em Saúde no SUS: Java 21, Spring Boot 4, MySQL"/>
-<img src="assets/triagem.svg" width="49%" alt="Triagem Odontológica: Spring Boot, React, MariaDB, Docker"/>
-<img src="assets/mapa.svg" width="49%" alt="Mapa da Acessibilidade, em equipe: React, Node.js, Prisma, MySQL"/>
-<a href="https://github.com/pauloricardson/my-contacts-project"><img src="assets/contacts.svg" width="49%" alt="MyContacts API: Java 21, Spring Security, JUnit 5"/></a>
+<img src="assets/p1.svg" width="49%" alt="Regulação em Saúde (SUS), código privado"/>
+<img src="assets/p2.svg" width="49%" alt="Triagem Odontológica, código privado"/>
+<img src="assets/p3.svg" width="49%" alt="Mapa da Acessibilidade, em equipe"/>
+<a href="https://github.com/pauloricardson/my-contacts-project"><img src="assets/p4.svg" width="49%" alt="MyContacts API"/></a>
+<img src="assets/p5.svg" width="49%" alt="Reestruturação de banco de dados legado"/>
+<a href="https://github.com/pauloricardson/classificacao-doencas-bananeiras"><img src="assets/p6.svg" width="49%" alt="Classificação de doenças em bananeiras"/></a>
 </p>
 
-🍌 Veja também: [classificação de doenças em bananeiras](https://github.com/pauloricardson/classificacao-doencas-bananeiras), uma aplicação web com modelo de classificação de imagens.
+<img src="assets/t2.svg" width="100%" alt="Pesquisa"/>
 
-<img src="assets/sec-pesquisa.svg" width="100%" alt="Pesquisa e publicações"/>
+<img src="assets/research.svg" width="100%" alt="ICPA / ConBAP · aceito: Detecção de cachos de banana com Faster R-CNN; SBIAgro · aceito: Detecção com YOLOv8 e um novo dataset; primeiro autor: Doenças em folhas de bananeira; ENCIFAT · primeiro autor: Vulnerabilidades e segurança no Sistema Pix; ENCIFAT · coautoria: Força e criação de senhas"/>
 
-<img src="assets/art-icpa.svg" width="100%" alt="Aceito no 17th ICPA 2026, coautoria: detecção de cachos e pedúnculos de bananeira com Faster R-CNN"/>
-<img src="assets/art-sbiagro.svg" width="100%" alt="Aceito no SBIAgro 2025, coautoria: detecção de cachos de banana com YOLOv8 e novo dataset"/>
-<img src="assets/art-folhas.svg" width="100%" alt="Aceito, primeiro autor: comparação de arquiteturas para doenças em folhas de bananeira"/>
-<img src="assets/art-pix.svg" width="100%" alt="III ENCIFAT 2024, primeiro autor: vulnerabilidades e segurança no Sistema Pix"/>
+<img src="assets/t3.svg" width="100%" alt="Jornada"/>
 
-- 📦 [Dataset público de cachos e engaços de banana (Roboflow)](https://app.roboflow.com/detectionbunchstalk/detection_bunch_stalk-xd2v9/10)
-- 🎤 Apresentação do trabalho sobre o dataset no ENICIT 2025 (IFCE)
-- 🔐 III ENCIFAT 2024: coautoria em trabalho sobre força de senhas
-- 🔬 Integrante do grupo de pesquisa TIC para Desenvolvimento Regional (TIC2DES), IFCE
+<a href="https://github.com/softex-sistemas-agentes-paulo-ricardson"><img src="assets/journey.svg" width="100%" alt="TrendsIA; Residência em TIC; monitoria no PartiuIF"/></a>
 
-<img src="assets/sec-formacao.svg" width="100%" alt="Formação"/>
+<img src="assets/t4.svg" width="100%" alt="Tecnologias"/>
 
-<a href="https://github.com/softex-sistemas-agentes-paulo-ricardson"><img src="assets/trendsia.svg" width="100%" alt="TrendsIA, Capacitação em Agentes de IA, em andamento: ver meus projetos"/></a>
-
-<p align="center"><a href="https://github.com/softex-sistemas-agentes-paulo-ricardson/p0-primeiro-fluxo-llm">P0 · Primeiro fluxo com LLM</a> &nbsp;•&nbsp; <a href="https://github.com/softex-sistemas-agentes-paulo-ricardson/p1-analise-viabilidade-caso-real">P1 · Análise de viabilidade</a></p>
-
-<img src="assets/residencia.svg" width="100%" alt="Residência em TIC: MVP de ponto eletrônico em Java"/>
-
-<img src="assets/experiencia.svg" width="100%" alt="Monitor no PartiuIF; capacitação em Visão Computacional; trilha de soft skills"/>
-
-<img src="assets/sec-stack.svg" width="100%" alt="Tecnologias"/>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,python,ts,js,react,nodejs,mysql,docker,nginx,git,github&perline=6" alt="Java, Spring, Python, TypeScript, JavaScript, React, Node.js, MySQL, Docker, Nginx, Git, GitHub"/>
-
-</div>
-
-<p align="center"><b>🎯 Busco estágio ou posição inicial em desenvolvimento de software</b> (back-end, full stack ou banco de dados)<br/><a href="mailto:dev.ricardson@gmail.com">dev.ricardson@gmail.com</a></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2563eb&height=90&section=footer" alt="" width="100%"/>
+<p align="center"><img src="https://skillicons.dev/icons?i=java,spring,python,ts,react,nodejs,mysql,docker,git" alt="Java, Spring, Python, TypeScript, React, Node.js, MySQL, Docker, Git"/></p>
