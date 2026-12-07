@@ -4,16 +4,7 @@
 
 <img src="assets/t0.svg" width="100%" alt="Sobre mim"/>
 
-<img src="assets/about.svg" width="100%" alt="Sou estudante de Ciência da Computação no IFCE Iguatu, com conclusão prevista para 2028. Gosto de transformar problemas reais em software: hoje, principalmente na saúde pública, em sistemas de triagem, encaminhamento e regulação. Na pesquisa, uso visão computacional em imagens agrícolas, sobretudo na cultura da banana. Estou me aprofundando em agentes de IA e tenho interesse em segurança da informação."/>
-
-<img src="assets/t5.svg" width="100%" alt="O que eu faço"/>
-
-<p align="center">
-<img src="assets/s1.svg" width="49%" alt="Back-end: APIs REST com Java e Spring Boot"/>
-<img src="assets/s2.svg" width="49%" alt="Dados: modelagem relacional, UML, normalização"/>
-<img src="assets/s3.svg" width="49%" alt="Segurança: proteção de dados e LGPD"/>
-<img src="assets/s4.svg" width="49%" alt="IA: deep learning, visão computacional e LLM"/>
-</p>
+<img src="assets/about.svg" width="100%" alt="Estudante de Ciência da Computação no IFCE Iguatu (conclusão prevista em 2028). Construo sistemas para a saúde pública e pesquiso visão computacional na agricultura. Estou me aprofundando em agentes de IA e tenho interesse em segurança da informação."/>
 
 <img src="assets/t1.svg" width="100%" alt="Projetos"/>
 
@@ -37,3 +28,5 @@
 <img src="assets/t4.svg" width="100%" alt="Tecnologias"/>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=java,spring,python,ts,react,nodejs,mysql,docker,git" alt="Java, Spring, Python, TypeScript, React, Node.js, MySQL, Docker, Git"/></p>
+
+<p align="center"><sub>APIs REST · modelagem de dados e UML · segurança e LGPD · deep learning</sub></p>
