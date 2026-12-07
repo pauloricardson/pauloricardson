@@ -5,13 +5,13 @@ Construo sistemas para problemas reais, com atenção especial à **saúde públ
 
 ## 🚀 Em que estou trabalhando
 
-**Regulação em saúde no SUS** · *Java 21, Spring Boot, MySQL, Flyway*
+**Regulação em saúde no SUS** · *Java 21, Spring Boot, MySQL, Flyway*\
 Sistema municipal de regulação, com foco inicial em odontologia, com requisitos, regras de negócio e modelagem de dados documentados.
 
-**Triagem e encaminhamento odontológico** · *Java, Spring Boot, React, TypeScript, MariaDB, Docker, Nginx*
+**Triagem e encaminhamento odontológico** · *Java, Spring Boot, React, TypeScript, MariaDB, Docker, Nginx*\
 Encaminhamento de pacientes para especialidades odontológicas na rede municipal.
 
-**Pesquisa em visão computacional** · *Processamento digital de imagens*
+**Pesquisa em visão computacional** · *Processamento digital de imagens*\
 Pesquisa de TCC sobre imagens de satélite e sensoriamento remoto.
 
 ## 📌 Projetos abertos
